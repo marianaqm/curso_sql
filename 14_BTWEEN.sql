@@ -1,0 +1,1 @@
+SELECT * FROM usuarios WHERE name BETWEEN 20 AND 30;
