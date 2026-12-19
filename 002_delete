@@ -1,0 +1,2 @@
+DELETE FROM usuarios WHERE user_id =11;
+--siempre con un comando
