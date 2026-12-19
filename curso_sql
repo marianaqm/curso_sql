@@ -1,1 +1,10 @@
+USE hello_mysql;
 
+CREATE TABLE usuarios (
+    user_id INT PRIMARY KEY NOT NULL AUTO_INCREMENT,
+    name VARCHAR(50) NOT NULL,
+    surname VARCHAR(100),
+    age INT,
+    init_date DATE NULL,
+    email VARCHAR(100) NULL
+);
