@@ -1,0 +1,22 @@
+CREATE TABLE personas (
+  id int ,
+  name varcher,
+  age int , 
+  email varcher ,
+  created date, 
+  );
+CREATE TABLE personas2 (
+  id int NOT NULL,
+  name varcher,
+  age int, 
+  email varcher ,
+  created date, 
+  );
+USE hello_mysql;
+CREATE TABLE persons (
+  id INT NOT NULL,
+  name VARCHAR(100) NOT NULL,
+  age INT,
+  email VARCHAR(100),
+  created DATE
+);
